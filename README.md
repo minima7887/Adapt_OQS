@@ -4,9 +4,6 @@ Companion Python notebooks for the four-site Fenna–Matthews–Olson (FMO) simu
 
 How much does an adaptive time step improve accuracy for a fixed number of circuit updates? The notebooks follow an excitation initially at site 6, select Pauli rotations by orthogonal matching pursuit (OMP), and compare the simulated dynamics with the exact solution of the master equation.
 
-![Site 6 population and global Frobenius error over 888 updates. Adaptive steps track the exact population more closely than fixed steps.](docs/fmo-stepping.png)
-
-After 888 updates with the doubled-register encoding, the adaptive run gives a site 6 population of **0.271** near 1 ps, close to the exact value of **0.276**. The fixed-step run gives **0.034**. The plot shows the raw simulated populations, including a brief negative value in the fixed-step run. The doubled-register update does not enforce positivity.
 
 ## Quick start
 
