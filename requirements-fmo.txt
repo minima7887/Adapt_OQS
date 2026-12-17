@@ -1,0 +1,8 @@
+# Python 3.11 | v7_single_step_DS.ipynb and v7_single_step_SS.ipynb
+autograd==1.8.0
+matplotlib==3.7.2
+numpy==1.24.3
+pandas==2.3.3
+qutip==5.1.1
+scipy==1.11.1
+sympy==1.11.1

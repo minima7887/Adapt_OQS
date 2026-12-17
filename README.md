@@ -17,7 +17,7 @@ python -m pip install jupyterlab
 python -m jupyterlab
 ```
 
-Open [the FMO notebooks](GITS_Package/main_v7_time/) in JupyterLab. They construct the Hamiltonian and initial state directly and run on a classical computer. Keep the `GITS_Package/` and `MT_QI_Basic/` directories together at the repository root. The mixed-state notebooks also import a helper from `GITS_Package/main_v1_RandomAdded/` through `select_Pauli.py`.
+Open [the FMO notebooks](GITS_Package/main_v7_time/) in JupyterLab. They construct the Hamiltonian and initial state directly and run on a classical computer. Keep the `GITS_Package/` and `MT_QI_Basic/` directories together at the repository root.
 
 ### Compare adaptive and fixed steps
 
